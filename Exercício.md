@@ -26,6 +26,7 @@ INSERT INTO livros (nome_do_livro, nome_do_autor, sexo_do_autor, numero_de_pagin
 VALUES('Cavaleiro Real', 'Ana Claudia', 'f', 465, 49.9, 'rj', 2009);
 
 /* Consultas SQL */
+
 -- 1 – Trazer todos os dados
 SELECT * FROM livros;
 
